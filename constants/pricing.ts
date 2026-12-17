@@ -16,6 +16,13 @@ export const pricingRows: PricingRow[] = [
     price:
       "135 € pour la base + 65 € pour le premier split supplémentaire, puis tarif dégressif de 5 € par split supplémentaire",
   },
+  {
+    id: "gainable",
+    name: "Forfait gainable",
+    detail:
+      "Pour une unité intérieure facilement accessible en faux plafond, une bouche de reprise et une unité extérieure. Chaque bouche de reprise supplémentaire fait l'objet d'un nettoyage, d'un remplacement de son filtre et d'une désinfection de son circuit aéraulique",
+    price: "180 € puis 30 € par bouche de reprise supplémentaire",
+  },
 ];
 
 export const pricingNotes: PricingNote[] = [

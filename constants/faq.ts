@@ -35,7 +35,7 @@ export const faqItems: FaqItem[] = [
     id: "brands",
     question: "Intervenez-vous sur toutes les marques de climatisation ?",
     answer:
-      "Oui, nous intervenons sur la majorité des marques et modèles : split, multi-split et pompe à chaleur air/air.",
+      "Oui, nous intervenons sur la majorité des marques et modèles : split, multi-split, gainable et pompe à chaleur air/air.",
   },
   {
     id: "consumption",

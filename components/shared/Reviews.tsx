@@ -1,7 +1,8 @@
-import { Quote, Star } from "lucide-react";
+import { ExternalLink, Quote, Star } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/ui/Reveal";
-import { reviews, reviewsSummary } from "@/constants/reviews";
+import { googleReviewsUrl, reviews, reviewsSummary } from "@/constants/reviews";
 
 function Stars({ rating }: { rating: number }) {
   return (
@@ -71,9 +72,22 @@ export function Reviews() {
         ))}
       </ul>
 
-      <p className="text-center text-sm text-text-muted">
-        Avis déposés par nos clients sur notre fiche Google, reproduits sans modification.
-      </p>
+      <div className="flex flex-col items-center gap-4 text-center">
+        <p className="text-sm text-text-muted">
+          Avis issus de notre fiche Google Business Profile, non modifiés.
+        </p>
+        <Button
+          variant="outline"
+          href={googleReviewsUrl}
+          external
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Voir tous nos avis sur Google
+          <ExternalLink size={16} aria-hidden="true" />
+          <span className="sr-only">(nouvel onglet)</span>
+        </Button>
+      </div>
     </div>
   );
 }

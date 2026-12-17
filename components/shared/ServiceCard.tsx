@@ -17,11 +17,11 @@ export function ServiceCard({ service, index = 0, compact = false }: ServiceCard
       <Card hover className="flex h-full flex-col">
         <IconBadge name={service.icon} />
         <h3 className="mt-5 text-lg font-semibold">{service.title}</h3>
-        <p className="mt-2 flex-1 text-sm">{service.description}</p>
+        <p className="mt-2 text-sm">{service.description}</p>
 
         {!compact && (
           <ul className="mt-4 space-y-1">
-            {service.includes.slice(0, 3).map((item) => (
+            {service.includes.map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-text-secondary">
                 <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" aria-hidden="true" />
                 {item}

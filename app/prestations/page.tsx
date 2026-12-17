@@ -21,7 +21,7 @@ import { getFaqByIds, prestationsFaqIds } from "@/constants/faq";
 export const metadata = generatePageMetadata({
   title: `Prestations & tarifs — ${siteConfig.name}`,
   description:
-    "Découvrez nos prestations de nettoyage et désinfection de climatisation. Tarifs transparents, devis gratuit. Split, multi-split et pompe à chaleur air/air.",
+    "Découvrez nos prestations de nettoyage et désinfection de climatisation. Tarifs transparents, devis gratuit. Split, multi-split, gainable et pompe à chaleur air/air.",
   path: "/prestations",
   keywords: [
     "nettoyage climatisation",

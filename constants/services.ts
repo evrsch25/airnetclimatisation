@@ -1,7 +1,7 @@
 import type { Service } from "@/types";
 
 export const servicesIntro =
-  "Chaque intervention est adaptée à votre installation pour garantir un nettoyage rigoureux, une désinfection efficace et une remise en service dans les meilleures conditions. Nous intervenons sur les splits, multi-splits et pompes à chaleur air/air.";
+  "Chaque intervention est adaptée à votre installation pour garantir un nettoyage rigoureux, une désinfection efficace et une remise en service dans les meilleures conditions. Nous intervenons sur les splits, multi-splits, gainables et pompes à chaleur air/air.";
 
 export const services: Service[] = [
   {
@@ -59,5 +59,24 @@ export const services: Service[] = [
     ],
     audience: "Particuliers et professionnels",
     icon: "Thermometer",
+  },
+  {
+    id: "gainable",
+    title: "Gainable",
+    description:
+      "Nettoyage et désinfection de votre climatisation gainable, des bouches de reprise et de soufflage jusqu'à l'unité extérieure.",
+    includes: [
+      "Vérification d'étanchéité du circuit",
+      "Contrôle du bornier électrique",
+      "Nettoyage de la bouche de reprise",
+      "Remplacement du filtre de la bouche de reprise",
+      "Nettoyage des bouches de soufflage",
+      "Désinfection du circuit aéraulique",
+      "Démontage et nettoyage de l'unité extérieure",
+      "Test de fonctionnement",
+    ],
+    benefits: ["Air plus sain", "Filtre de reprise remplacé"],
+    audience: "Particuliers et professionnels",
+    icon: "Wind",
   },
 ];

@@ -134,7 +134,7 @@ export default async function CityPage({ params }: PageProps) {
       <Section
         eyebrow="Nos interventions"
         title={`Ce que nous nettoyons à ${city.name}`}
-        subtitle="Split, multi-split et pompe à chaleur air/air, chez les particuliers comme chez les professionnels."
+        subtitle="Split, multi-split, gainable et pompe à chaleur air/air, chez les particuliers comme chez les professionnels."
         background="surface"
       >
         <ServiceGrid services={services} compact />

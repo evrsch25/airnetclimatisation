@@ -59,6 +59,10 @@ export const reviews: Review[] = [
   },
 ];
 
+/** Ouvre le panneau des avis de la fiche Google Business Profile (note globale et nombre total) */
+export const googleReviewsUrl =
+  "https://search.google.com/local/reviews?placeid=ChIJ8SiS-VsWdIsRv3raqjrHElY&hl=fr";
+
 export const reviewsSummary = {
   average: "5,0",
   count: reviews.length,
