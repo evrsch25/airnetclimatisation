@@ -2,7 +2,7 @@ import { ExternalLink, Quote, Star } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/ui/Reveal";
-import { googleReviewsUrl, reviews, reviewsSummary } from "@/constants/reviews";
+import { googleReviewsUrl, reviews } from "@/constants/reviews";
 
 function Stars({ rating }: { rating: number }) {
   return (
@@ -23,15 +23,9 @@ export function Reviews() {
   return (
     <div className="space-y-8">
       <Reveal>
-        <div className="mx-auto flex max-w-md flex-col items-center gap-2 rounded-[var(--radius-card)] border border-border bg-background px-6 py-5 text-center shadow-sm">
-          <p className="text-4xl font-bold tracking-tight text-text-primary">
-            {reviewsSummary.average}
-          </p>
-          <Stars rating={5} />
-          <p className="text-sm text-text-secondary">
-            {reviewsSummary.count} {reviewsSummary.source}
-          </p>
-        </div>
+        <p className="mx-auto w-fit rounded-[var(--radius-card)] border border-border bg-background px-8 py-4 text-center text-2xl font-bold tracking-tight text-text-primary shadow-sm">
+          Avis Google
+        </p>
       </Reveal>
 
       <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
